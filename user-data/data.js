@@ -1,6 +1,15 @@
+// Full years elapsed since starting as a data scientist (July 2022)
+const DS_START = new Date(2022, 6, 1); // month is 0-indexed: 6 = July
+const yearsAsDataScientist = (() => {
+  const now = new Date();
+  let years = now.getFullYear() - DS_START.getFullYear();
+  if (now.getMonth() < DS_START.getMonth()) years--;
+  return years;
+})();
+
 export const bio = [
   "Hey there, I'm Tessa Cannon!",
-  "<strong>Data Scientist </strong> with 2+ years of experience building data-driven solutions. Recently completed my MSc in Artificial Intelligence for Sustainable Development at University College London.",
+  `<strong>Data Scientist </strong> with ${yearsAsDataScientist}+ years of experience building data-driven solutions. Recently completed my MSc in Artificial Intelligence for Sustainable Development at University College London.`,
   "Skilled in Python, R, SQL, and data visualization tools. Advanced knowledge of the statistics and mathematics behind machine learning algorithms. Particularly interested in diffusion models and computer vision.",
   "Passionate about applying technical skills to promote sustainable development and build AI used for good.",
 ];
