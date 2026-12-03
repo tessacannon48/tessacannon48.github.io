@@ -23,6 +23,14 @@ export const skills = [
 
 export const experience = [
   {
+    title: "Tavern Research",
+    duration: "Jan 2026 - Present",
+    subtitle: "Data Scientist II",
+    details: [],
+    tags: [],
+    icon: "bar-chart",
+  },
+  {
     title: "Valtech",
     duration: "Jul 2022 - May 2024",
     subtitle: "Data Science Analyst",
